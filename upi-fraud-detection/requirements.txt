@@ -10,5 +10,6 @@ qrcode[pil]>=7.4.2
 pillow>=10.0.0
 opencv-python-headless>=4.9.0
 pytest>=8.0.0
+gunicorn>=22.0.0
 # Optional for external MySQL server mode (SQLite works out of the box):
 # mysql-connector-python>=9.0.0
